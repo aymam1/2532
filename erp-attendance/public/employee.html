@@ -1,0 +1,45 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>حضور الموظف</title>
+  <style>body{font-family:Arial, sans-serif;direction:rtl;text-align:center;padding:20px}button{padding:10px 20px;margin:10px}</style>
+  <style>
+    .company-header{width:100%;text-align:center;font-weight:700;font-size:20px;color:#0b61d8;margin-bottom:12px}
+  </style>
+  <style>
+    .footer-credit{position:fixed;left:0;right:0;bottom:6px;text-align:center;font-size:12px;color:#0b61d8;z-index:1000}
+    .footer-credit .shimmer{position:relative;display:inline-block;color:#0b61d8}
+    .footer-credit .shimmer::before{content:'';position:absolute;top:0;left:-120%;width:80%;height:100%;background:linear-gradient(90deg, rgba(255,255,255,0) 0%, rgba(255,255,255,0.85) 50%, rgba(255,255,255,0) 100%);transform:skewX(-20deg);animation:shimmer 2.6s linear infinite;pointer-events:none;opacity:0.9}
+    @keyframes shimmer{0%{left:-120%}100%{left:220%}}
+  </style>
+</head>
+<body>
+  <div class="company-header">شركة دنيا الافراح</div>
+  <div class="card">
+    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px">
+      <div style="font-weight:600">حضور الموظفين</div>
+      <div>
+        <input id="admin_pass" placeholder="كلمة المرور للدخول للوحة" style="padding:6px;border-radius:6px;border:1px solid #ddd;margin-left:8px" />
+        <button id="go_admin" class="btn">الانتقال الى لوحه التحكم</button>
+      </div>
+    </div>
+    <h1 id="title">حضور/انصراف</h1>
+    <p id="tokenInfo" class="muted"></p>
+    <div class="fields">
+      <label>أدخل رقم الموظف</label>
+      <input id="emp_input" placeholder="أدخل رقم الموظف" />
+      <div id="emp_check" class="muted"></div>
+    </div>
+    
+    <div id="info" class="status"></div>
+    <div class="actions">
+      <button id="in" class="btn primary">تسجيل حضور</button>
+      <button id="out" class="btn danger">تسجيل انصراف</button>
+    </div>
+  </div>
+  <script src="/app.js"></script>
+  <div class="footer-credit"><span class="shimmer">المصمم والمطور ايمن الصلوي</span></div>
+</body>
+</html>
